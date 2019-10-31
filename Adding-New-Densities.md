@@ -1,4 +1,4 @@
-This is a short guide to adding new distributions to this package.
+This is a short guide to adding new distributions to this package. Thanks for your interest!
 
 0. Make sure there is a CRAN package containing at least the density function, i.e. `package::dyourdensity` is possible to import. If this does not exist your pull request won't be accepted.
 
