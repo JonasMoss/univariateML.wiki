@@ -8,6 +8,6 @@ This is a short guide to adding new distributions to this package. Thanks for yo
 
 3. Add tests. There are plenty of patterns in the `test_that` directory. Be sure to test different kinds of options if applicable (see e.g. `mlbeta`). You *must* have 100% code coverage; run `covr::report()`. Please make more tests rather than fewer.
  
-4. If the distribution has some strange behaviour, such as `mllomax`, add the appropriate section to the distributions vignette.
+4. If the distribution has some strange behaviour, such as `mllomax` has, add the appropriate section to the distributions vignette.
 
 5. Make a pull request!
