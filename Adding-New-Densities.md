@@ -1,6 +1,6 @@
 This is a short guide to adding new distributions to this package. Thanks for your interest!
 
-0. Make sure there is a CRAN package containing at least the density function, i.e. `package::dyourdensity` is possible to import. If this does not exist your pull request won't be accepted.
+0. Make sure there is a CRAN package containing at least the density function. That is, `package::dyourdensity` is possible to import. If this does not exist your pull request won't be accepted.
 
 1. Search the literature and try to find algorithms. Try to program a fast and reliable algorithm. If you fail to find good custom algorithms, use `nlm`, `constrOptim` or something similar. This is the approach taken in `mlcauchy` and `mllogis`. `mlbeta` also uses `nlm` but does so intelligently and is much faster than `mlcauchy` and `mllogit`.
 
